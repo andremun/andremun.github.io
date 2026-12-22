@@ -86,7 +86,7 @@ My research interests are randomised optimisation heuristics, automated optimisa
   - Sole Coordinator [S2/2025–2026] (~70 students per session)
   - Coordinator and Lecturer of twelve sessions [S2/2023–2024] (~40 students per session)
   - Lecturer of twelve sessions [S2/2022] (~40 students per session)
-  - SES scores: 4.45 (2022), 4.21 (2023), 4.02 (2024), 4.57 (2025)
+  - SES scores: 4.45 (2022), 4.21 (2023), 4.02 (2024), 4.57 (2025), 4.25 (2026)
 - **COMP90038** Algorithms and Complexity (PG Compulsory), School of Computing and Information Systems, The University of Melbourne — Lecturer of twelve sessions [S2/2018–2019] (~350 students per session). Average SES: 4.03.
 - **ECE3093** Optimisation, Estimation, and Numerical Methods (UG Compulsory), School of Mathematical Sciences, Monash University — Tutor [S1/2015–2017] (~25 students per tutorial)
 
