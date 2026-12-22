@@ -13,13 +13,13 @@ Grants are listed from newest to oldest.
 
 ### Leveraging Machine Learning and Ultra-Scale Computing for Solving Large Optimisation Problems
 
-**Scheme:** Dyason Fellowship, The University of Melbourne (2025DYA013) | **Funding:** AU$7,896
+**Scheme:** Dyason Fellowship, The University of Melbourne (2025DYA013) · **Funding:** AU$7,896
 
 **Investigator:** **M.A. Muñoz**
 
 ### A Scalable Machine Learning Platform for Pharmaceutical Manufacture
 
-**Scheme:** Australia Economic Accelerator Ignite (IG240100160) | **Funding:** AU$428,296
+**Scheme:** Australia Economic Accelerator Ignite (IG240100160) · **Funding:** AU$428,296
 
 **Investigators:** M. Czyz, A. Polyzos, K. Smith-Miles and **M.A. Muñoz**
 
@@ -29,7 +29,7 @@ Grants are listed from newest to oldest.
 
 ### Fitness Landscapes of High-Dimensional Black-Box Optimisation in Structural Mechanics
 
-**Scheme:** Franco-Australian Hubert Curien Program | **Funding:** €4,000 (AU$6,800)
+**Scheme:** Franco-Australian Hubert Curien Program · **Funding:** €4,000 (AU$6,800)
 
 **Investigators:** C. Doerr, M.L. Santori, M. Gallagher, K. Smith-Miles and **M.A. Muñoz**
 
@@ -39,7 +39,7 @@ Grants are listed from newest to oldest.
 
 ### Exploring Strategies for Constructing Algorithm Portfolios
 
-**Scheme:** Research Sprint Scheme, ARC Centre of Excellence for Mathematical and Statistical Frontiers (ACEMS) | **Funding:** AU$20,000
+**Scheme:** Research Sprint Scheme, ARC Centre of Excellence for Mathematical and Statistical Frontiers (ACEMS) · **Funding:** AU$20,000
 
 **Investigators:** **M.A. Muñoz** and S. Kandanaarachchi
 
@@ -49,7 +49,7 @@ Grants are listed from newest to oldest.
 
 ### Evaluating Critical Raw Material Supply for Australia's Defence Sector
 
-**Scheme:** Defence Science Institute | **Funding:** AU$50,000
+**Scheme:** Defence Science Institute · **Funding:** AU$50,000
 
 **Investigators:** M. Yellishetty, S. Northey, Y. Yuan, Z. Weng, S. Walsh and **M.A. Muñoz**
 
@@ -59,7 +59,7 @@ Grants are listed from newest to oldest.
 
 ### Intruder Alert! Detecting and Classifying Events in Noisy Time Series
 
-**Scheme:** ARC Linkage Projects ([LP160101885](https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/LP160101885)), 2017–2019 | **Funding:** AU$204,000
+**Scheme:** ARC Linkage Projects ([LP160101885](https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/LP160101885)), 2017–2019 · **Funding:** AU$204,000
 
 **Investigators:** K.A. Smith-Miles, R. Hyndman, **M.A. Muñoz** and J. Katsifolis
 
@@ -73,7 +73,7 @@ Administered by Monash University, with Ava Risk Group, the parent company of Fu
 
 ### Preventing Bushfires by Early Detection of Branches on Powerlines
 
-**Scheme:** Research Support Scheme, ARC Centre of Excellence for Mathematical and Statistical Frontiers (ACEMS) | **Funding:** AU$13,468
+**Scheme:** Research Support Scheme, ARC Centre of Excellence for Mathematical and Statistical Frontiers (ACEMS) · **Funding:** AU$13,468
 
 **Investigators:** S. Kandanaarachchi, **M.A. Muñoz** and P.D. Talagala
 
@@ -83,7 +83,7 @@ Administered by Monash University, with Ava Risk Group, the parent company of Fu
 
 ### Improved Intrusion Detection Analysis
 
-**Scheme:** Research Connections, Department of Industry, Innovation and Science (RC53128) | **Funding:** AU$100,000
+**Scheme:** Research Connections, Department of Industry, Innovation and Science (RC53128) · **Funding:** AU$100,000
 
 **Investigators:** K.A. Smith-Miles, **M.A. Muñoz** and S. Kandanaarachchi
 
@@ -93,6 +93,6 @@ Administered by Monash University, with Ava Risk Group, the parent company of Fu
 
 ### New Mathematical Models for Data Handling
 
-**Scheme:** Research Connections, Department of Industry, Innovation and Science (RC48547) | **Funding:** AU$100,000
+**Scheme:** Research Connections, Department of Industry, Innovation and Science (RC48547) · **Funding:** AU$100,000
 
 **Investigators:** K.A. Smith-Miles and **M.A. Muñoz**

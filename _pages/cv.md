@@ -83,7 +83,7 @@ My research interests are randomised optimisation heuristics, automated optimisa
 ## Teaching
 
 - **COMP90083** Computational Modelling and Simulation (PG Elective), School of Computing and Information Systems, The University of Melbourne
-  - Sole Coordinator [S2/2025] (~50 students)
+  - Sole Coordinator [S2/2025–2026] (~70 students per session)
   - Coordinator and Lecturer of twelve sessions [S2/2023–2024] (~40 students per session)
   - Lecturer of twelve sessions [S2/2022] (~40 students per session)
   - SES scores: 4.45 (2022), 4.21 (2023), 4.02 (2024), 4.57 (2025)
@@ -94,11 +94,11 @@ My research interests are randomised optimisation heuristics, automated optimisa
 
 ## Supervision
 
-### Current PhD students (6)
-Parsa Babadi Noroozi (2026–, principal supervisor 50%, with M. Zahedi and S. Mutch), Lantao Zhang (2025–, AGL Energy, principal supervisor 50%, with M. Kirley and K. Smith-Miles), Margherita Battistotti (2024–, joint UoM/Manchester, co-supervisor 30%, with K. Smith-Miles, M. López-Ibañez and J. Handl), Behzad Moradi (2023–, joint supervisor 50%, with M. Kirley), Anthony Rasulo (2022–, joint UoM/Manchester, co-supervisor 30%, with K. Smith-Miles, M. López-Ibañez and J. Handl), Luxin Fang (2021–, joint supervisor 50%, with L. Andrew)
+### Current PhD students (5)
+Parsa Babadi Noroozi (2026–, principal supervisor 50%, with M. Zahedi and S. Mutch), Lantao Zhang (2025–, AGL Energy, principal supervisor 50%, with M. Kirley and K. Smith-Miles), Margherita Battistotti (2024–, joint UoM/Manchester, co-supervisor 30%, with K. Smith-Miles, M. López-Ibañez and J. Handl), Behzad Moradi (2023–, joint supervisor 50%, with M. Kirley), Anthony Rasulo (2022–, joint UoM/Manchester, co-supervisor 30%, with K. Smith-Miles, M. López-Ibañez and J. Handl)
 
-### Completed PhD students (4)
-Hanan Alsouly (2020–2025, joint supervisor 50% with M. Kirley; currently Lecturer at Al-Imam Muhammad Ibn Saud Islamic University, Saudi Arabia), Nicolau Andrés-Thio (2020–2024, joint supervisor 50% with K. Smith-Miles; Boeing Australia industry-based PhD; currently Consultant at Endgame Analytics, Australia), Hossein Alipour (2019–2023, joint supervisor 50% with K. Smith-Miles; currently Senior Technology Solutions Specialist at Telstra), Estefania Yap (2017–2022, joint supervisor 50% with K. Smith-Miles; currently Chief of AI Systems at Australian Systems Research Pty Ltd)
+### Completed PhD students (5)
+Luxin Fang (2021–2026, joint supervisor 50% with L. Andrew), Hanan Alsouly (2020–2025, joint supervisor 50% with M. Kirley; currently Lecturer at Al-Imam Muhammad Ibn Saud Islamic University, Saudi Arabia), Nicolau Andrés-Thio (2020–2024, joint supervisor 50% with K. Smith-Miles; Boeing Australia industry-based PhD; currently Consultant at Endgame Analytics, Australia), Hossein Alipour (2019–2023, joint supervisor 50% with K. Smith-Miles; currently Senior Technology Solutions Specialist at Telstra), Estefania Yap (2017–2022, joint supervisor 50% with K. Smith-Miles; currently Chief of AI Systems at Australian Systems Research Pty Ltd)
 
 ### Completed Master's students (selected)
 Parsa Babadi Noroozi (2025, MDSc, sole supervisor — placed 3rd in ESA Spacecraft Anomaly Challenge at ML4ITS2025/ECML-PKDD), Sanjit Kumar Raj Kumar (2025, MCS, sole supervisor), Ashar Siddiqui (2024–2025, MCS, sole supervisor), Pan Yue (2024, MCS, co-supervisor 45%), Yin-Shao Chen (2024, MCS, co-supervisor 45%), Runqi Zhao (2022, MInfoTech, sole supervisor), Paul Ou (2022, MInfoTech, sole supervisor), Hao Li (2019–2020, MSc, sole supervisor), Christopher Hadi Oetomo (2019–2020, MSc, sole supervisor), Zhenhao Yu (2019, MInfoTech, sole supervisor)
