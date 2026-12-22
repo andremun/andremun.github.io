@@ -40,7 +40,7 @@ You can find the full CV [here](https://andremun.github.io/files/cv_master.pdf).
 
 My research interests are randomised optimisation heuristics, automated optimisation and machine learning, operations research, experimental algorithmics, and modelling and simulation.
 
-- **45 journal articles** and **30 conference papers**; **2,605 citations** ([Google Scholar](https://scholar.google.com/citations?user=qIw0wzkAAAAJ&hl=en), 1,531 in Scopus), **h-index 27** (20 in Scopus), with 1,865 Google Scholar citations since 2021
+- **45 journal articles** and **30 conference papers**; **2,605 citations** ([Google Scholar](https://scholar.google.com/citations?user=qIw0wzkAAAAJ&hl=en), 1,531 in Scopus), **h-index 27** (20 in Scopus), with 1,865 (1,160) citations since 2021 on an upward trajectory
 - Invited participant at Schloss Dagstuhl seminars (2016, 2023) and Lorentz Centre workshop *Benchmarked* (2020)
 - Tutorial presenter at GECCO'24, PPSN'24, IJCNN'24, PRICAI'23, CEC'20
 - Lead developer of [MATILDA](https://matilda.unimelb.edu.au/matilda/) (Melbourne Algorithm Test Instance Library with Data Analytics), a cloud platform for Instance Space Analysis with 200+ users across 4+ countries and 3,000+ jobs processed
