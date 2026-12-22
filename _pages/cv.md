@@ -83,7 +83,7 @@ My research interests are randomised optimisation heuristics, automated optimisa
 ## Teaching
 
 - **COMP90083** Computational Modelling and Simulation (PG Elective), School of Computing and Information Systems, The University of Melbourne
-  - Sole Coordinator [S2/2025–2026] (~70 students per session)
+  - Sole Coordinator [S2/2025–2026] (~65 students per session)
   - Coordinator and Lecturer of twelve sessions [S2/2023–2024] (~40 students per session)
   - Lecturer of twelve sessions [S2/2022] (~40 students per session)
   - SES scores: 4.45 (2022), 4.21 (2023), 4.02 (2024), 4.57 (2025), 4.25 (2026)
