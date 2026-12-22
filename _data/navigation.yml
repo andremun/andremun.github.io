@@ -12,8 +12,5 @@ main:
   - title: "Projects"
     url: /portfolio/
 
-  - title: "Software"
-    url: /software/
-
   - title: "CV"
     url: /cv/
