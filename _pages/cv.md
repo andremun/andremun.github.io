@@ -44,6 +44,7 @@ My research interests are randomised optimisation heuristics, automated optimisa
 - Invited participant at Schloss Dagstuhl seminars (2016, 2023) and Lorentz Centre workshop *Benchmarked* (2020)
 - Tutorial presenter at GECCO'24, PPSN'24, IJCNN'24, PRICAI'23, CEC'20
 - Lead developer of [MATILDA](https://matilda.unimelb.edu.au/matilda/) (Melbourne Algorithm Test Instance Library with Data Analytics), a cloud platform for Instance Space Analysis with 200+ users across 4+ countries and 3,000+ jobs processed
+- Maintainer of the open-source toolkits [InstanceSpace](https://andremun.github.io/InstanceSpace/) (MATLAB) and [pyInstanceSpace](https://andremun.github.io/pyInstanceSpace/) (Python)
 - Industry partners, as researcher or supervisor of student teams:
   - **Future Fibre Technologies Ltd.** (2016–2019) — methods for detecting intrusion events across various operating environments while mitigating nuisances
   - **Powerline Bushfire Safety Program** (2017) — algorithms to identify plant species likely to cause a fault on a 22 kV power line
@@ -68,7 +69,14 @@ My research interests are randomised optimisation heuristics, automated optimisa
 | 2016 | Research Connection RC53128, with Smith-Miles, Kandanaarachchi | AU$100,000 |
 | 2015 | Research Connection RC48547, with Smith-Miles | AU$100,000 |
 
-**Total for grants listed above: >AU$930,000**
+**Total for grants listed above: >AU$930,000**. See [Research Grants](/portfolio/arc-projects) for project titles and details.
+
+---
+
+## Honours and Awards (Selected)
+
+- **2019** Finalist, Vienna Research Groups, Vienna Science and Technology Fund, Austria
+- **2017** Second place, Vegetation Detection Challenge, Department of Environment, Land, Water and Planning, State of Victoria
 
 ---
 
