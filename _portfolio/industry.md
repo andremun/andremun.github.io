@@ -11,7 +11,7 @@ A key component of my research is translating methodology into real-world impact
 
 ## AGL Energy (2024–present)
 
-Development of an **Anomaly Detection Model for Predictive Maintenance on Wind Turbines**. This collaboration was established through OPTIMA and has resulted in a fully funded ARC industry PhD scholarship (student: Lantao Zhang). A parallel Master of Data Science capstone project focused on predictive maintenance methods is also underway.
+Development of an **Anomaly Detection Model for Predictive Maintenance on Wind Turbines**. This collaboration was established through OPTIMA and supports a current PhD student, Lantao Zhang, on an ARC OPTIMA scholarship. A Master of Data Science capstone project on predictive maintenance methods was completed in 2024.
 
 ## IntelliSchool (2022)
 
